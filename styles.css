@@ -1,0 +1,17 @@
+#navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 200px;
+}
+
+#navlinks {
+    display: flex;
+    list-style: none;
+    gap: 50px
+}
+
+#navlinks a {
+    color: black;
+    text-decoration: none;
+}
