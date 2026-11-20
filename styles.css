@@ -9,12 +9,17 @@
     --surface: #243B5A;  
 
     /* Text colors */
-    --text-primary: #F4EAD2; 
+    --text-primary: #F8E8B8;
     --text-secondary: #A9B4C4;
 
     /* Other colors */
     --border: #34506F;
     --accent: #E6C377;
+
+    /* Typography */
+    --font-display: "Cormorant Garamond", serif;
+    --font-heading: "Montserrat", sans-serif;
+    --font-body: "Montserrat", sans-serif;
 }
 
 body {
