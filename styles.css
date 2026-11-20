@@ -120,15 +120,19 @@ body {
 }
 
 #contacts-content {
-    margin-top: 20px;
     display: flex;
     justify-content: space-around;
+    align-items: center;
+    margin-bottom: 64px;
 }
 
-#contacts-content {
-    margin-top: 20px;
-    display: flex;
-    justify-content: space-around;
+#contacts-content div {
+    font-size: 20px;
+    width: 400px;
+}
+
+#contacts-content div h3:first-child {
+    margin-top: 0px;
 }
 
 #contacts-content div button {
