@@ -107,6 +107,11 @@ body {
     transition: 0.2s;
 }
 
+#hero-buttons button:hover {
+    background-color: var(--primary);
+    color: var(--background);
+}
+
 #contacts-section {
     display: flex;
     justify-content: center;
