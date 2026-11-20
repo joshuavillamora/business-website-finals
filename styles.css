@@ -101,3 +101,20 @@ body {
     cursor: pointer;
     transition: 0.2s;
 }
+
+#contacts-section {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    margin: 40px 400px;
+}
+
+#contacts-section h2 {
+    text-align: center;
+}
+
+#contacts-content {
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-around;
+}
