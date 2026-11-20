@@ -118,3 +118,18 @@ body {
     display: flex;
     justify-content: space-around;
 }
+
+#contacts-content div button {
+    background-color: var(--primary);
+    color: var(--on-primary);
+    border: 1px solid var(--primary);
+    padding: 12px 24px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+#contacts-content div button:hover {
+    background-color: transparent;
+    color: var(--primary);
+}
