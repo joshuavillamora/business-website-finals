@@ -2,7 +2,7 @@
     /* Primary colors */
     --primary: #E6C377;
     --on-primary: #1C3049; 
-    --secondary: #F0D595; 
+    --secondary: #f0d595; 
 
     /* Background colors */
     --background: #1C3049;  
@@ -116,7 +116,8 @@ body {
     display: flex;
     justify-content: center;
     flex-direction: column;
-    margin: 40px 400px;
+    max-width: 1080px;
+    margin: 0 auto;
 }
 
 #contacts-section h2 {
@@ -126,18 +127,22 @@ body {
 
 #contacts-content {
     display: flex;
-    justify-content: space-around;
+    justify-content: space-between;
     align-items: center;
     margin-bottom: 64px;
 }
 
 #contacts-content div {
     font-size: 20px;
-    width: 400px;
+    max-width: 540px;
 }
 
 #contacts-content div h3:first-child {
     margin-top: 0px;
+}
+
+#contacts-content div p {
+    color: var(--text-primary);
 }
 
 #contacts-content div button {
