@@ -29,6 +29,28 @@ body {
     color: var(--primary);
 }
 
+.button {
+    background-color: var(--primary);
+    color: var(--on-primary);
+    border: 1px solid var(--primary);
+    padding: 12px 24px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.button:hover {
+    background-color: transparent;
+    color: var(--primary);
+}
+
+.section {
+    display: flex;
+    justify-content: center;
+    max-width: 1200px;
+    margin: 120px auto;
+}
+
 #navbar {
     background-color: rgba(28, 48, 73, 0.9);
     position: absolute;
@@ -113,11 +135,7 @@ body {
 }
 
 #contacts-section {
-    display: flex;
-    justify-content: center;
     flex-direction: column;
-    max-width: 1080px;
-    margin: 0 auto;
 }
 
 #contacts-section h2 {
@@ -145,17 +163,22 @@ body {
     color: var(--text-primary);
 }
 
-#contacts-content div button {
-    background-color: var(--primary);
-    color: var(--on-primary);
-    border: 1px solid var(--primary);
-    padding: 12px 24px;
-    font-size: 16px;
-    cursor: pointer;
-    transition: 0.2s;
+#about-section {
+    justify-content: space-between;
+    align-items: center;
 }
 
-#contacts-content div button:hover {
-    background-color: transparent;
-    color: var(--primary);
+#about-section div {
+    max-width: 540px;
+}
+
+#about-section div h2 {
+    font-size: 48px;
+    margin-top: 0px;
+    margin-bottom: 4px;
+}
+
+#about-section div p {
+    font-size: 20px;
+    color: var(--text-primary);
 }
