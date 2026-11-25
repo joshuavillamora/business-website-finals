@@ -1,0 +1,98 @@
+:root {
+    /* Primary colors */
+    --primary: #E6C377;
+    --on-primary: #1C3049; 
+    --secondary: #f0d595; 
+
+    /* Background colors */
+    --background: #1C3049;  
+    --surface: #243B5A;  
+
+    /* Text colors */
+    --text-primary: #F8E8B8;
+    --text-secondary: #A9B4C4;
+
+    /* Other colors */
+    --border: #34506F;
+    --accent: #E6C377;
+
+    /* Typography */
+    --font-display: "Cormorant Garamond", serif;
+    --font-heading: "Montserrat", sans-serif;
+    --font-body: "Montserrat", sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+
+body {
+    margin: 0px;
+    padding: 0px;
+    background-color: var(--background);
+    color: var(--primary);
+    font-family: var(--font-body);
+}
+
+#navbar {
+    background-color: rgba(28, 48, 73, 0.9);
+    position: absolute;
+    width: 100%;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 200px;
+}
+
+#navbar h2 {
+    color: var(--primary);
+}
+
+#navlinks {
+    display: flex;
+    list-style: none;
+    gap: 50px;
+    font-size: 20px;
+}
+
+#navlinks a {
+    color: var(--primary);
+    text-decoration: none;
+}
+
+/* HERO SECTION */
+#hero-aboutus {
+    min-height: 550px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 100px 20px 60px;
+
+    background:
+        linear-gradient(rgba(28, 48, 73, 0.65),
+        rgba(28, 48, 73, 0.85)),
+        url("../assets/aboutusbackground.jpg");
+
+    background-size: cover;
+    background-position: center;
+}
+
+#hero-aboutus h1 {
+    color: var(--primary);
+    font-family: var(--font-display);
+    font-size: 60px;
+    margin-bottom: 10px;
+}
+
+#hero-aboutus p {
+    color: var(--text-primary);
+    font-size: 18px;
+    max-width: 600px;
+    line-height: 1.7;
+}
