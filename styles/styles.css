@@ -189,16 +189,15 @@ body {
 .site-footer {
     background-color: var(--surface);
     border-top: 1px solid var(--border);
-    border-bottom: 1px solid var(--border);
     color: var(--primary);
-    padding: 2px 200px;
+    padding: 1.5rem 200px;
 }
 
 .footer-nav {    
-    display: flex;    
+    display: flex;
     justify-content: center;
-    gap: 5rem;
-    padding-top: 1rem;
+    flex-wrap: wrap;
+    gap: 1rem 5rem;
 }
 
 .footer-nav a {
