@@ -184,8 +184,20 @@ body {
 }
 
 .site-footer {
-    display: grid;
     background-color: var(--surface);
     color: var(--primary);
     padding: 8px 200px;
+}
+
+.footer-nav {    
+    display: flex;
+    gap: 2rem;
+}
+
+.footer-nav a {
+    justify-content: space-between;
+    text-decoration: none;
+    color: var(--primary);
+    font-size: 1rem;
+    font-weight: 600;
 }
