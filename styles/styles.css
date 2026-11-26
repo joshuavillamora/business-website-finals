@@ -191,7 +191,6 @@ body:has(#hero-section) #navbar {
     color: var(--text-primary);
 }
 
-<<<<<<< .merge_file_qWBaBD
 /* Split Container Layout */
 .split-container {
     display: flex;
@@ -567,21 +566,22 @@ body:has(#hero-section) #navbar {
     .info-value {
         text-align: left;
     }
-=======
+}
+    
 #bestseller-section {
-    max-width: 100vw;
+    max-width: 100%;
+    width: 100vw;
 }
 
-.bestseller {
+.bestseller img {
     margin: 0px;
     padding: 0px;
-    width: 33.33%;
+    width: 100%;
     opacity: 0.35;
     cursor: pointer;
     transition: 0.2s;
 }
 
-.bestseller:hover {
+.bestseller img:hover {
     opacity: 1;
->>>>>>> .merge_file_pkVWSl
 }
