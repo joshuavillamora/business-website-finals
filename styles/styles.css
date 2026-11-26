@@ -222,8 +222,12 @@ body {
 }
 
 .footer-copy {
-
+    margin: 0;
+    font-size: 0.9rem;
+    color: var(--text-secondary);
 }
 
 .footer-socials {
+    display: flex;
+    gap: 1.25rem;
 }
