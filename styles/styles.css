@@ -1,20 +1,21 @@
 :root {
     /* Primary colors */
-    --primary: #E6C377;
-    --on-primary: #1C3049; 
-    --secondary: #f0d595; 
+    --primary: #EBC678;
+    --on-primary: #10324E; 
 
     /* Background colors */
-    --background: #1C3049;  
+    --background: #10324E;  
     --surface: #243B5A;  
 
     /* Text colors */
-    --text-primary: #F8E8B8;
+    --text-primary: #EBC678;
     --text-secondary: #A9B4C4;
 
     /* Other colors */
     --border: #34506F;
-    --accent: #E6C377;
+    --sage: #8A9A5B;
+    --clay: #C28E70;
+    --charcoal: #4A4A48;
 
     /* Typography */
     --font-display: "Cormorant Garamond", serif;
