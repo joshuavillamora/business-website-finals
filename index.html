@@ -1,14 +1,18 @@
 <!DOCTYPE html>
+<html lang = "en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Kucho Cafe</title>
     <link rel="stylesheet" href="styles/styles.css">
+    <link rel="stylesheet" href="styles/home.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
     <link rel="icon" href="/assets/cafe-logo.jpg">
 </head>
+
 <body>
     <div id="navbar">
-        <h2>Kucho Cafe</h2>
+        <img src="assets/wordmark.jpg" alt="Centrale by Kucho" height="40">
         <ul id="navlinks">
             <li><a href="index.html">Home</a></li>
             <li><a href="products.html">Menu</a></li>
@@ -16,6 +20,7 @@
             <li><a href="contact.html">Contact</a></li>
         </ul>
     </div>
+    
     <div id="hero-section">
         <img src="/assets/hero-bg.jpg" alt="Cafe interior" id="hero-image">
         <div id="hero-content">
@@ -37,7 +42,19 @@
         </div>
         <img src="/assets/about.jpg" alt="Cool interior image" height="400px">
     </div>
-
+    
+    <div class="section" id="bestseller-section">
+        <div class="bestseller">
+            <img src="/assets/bestseller1.jpg">
+        </div>
+        <div class="bestseller">
+            <img src="/assets/bestseller2.jpg">
+        </div>
+        <div class="bestseller">
+            <img src="/assets/bestseller3.jpg">
+        </div>
+    </div>
+    
     <div class="section" id="contacts-section">
         <h2>Visit Us</h2>
         <div id="contacts-content">
@@ -54,5 +71,23 @@
         </div>
     </div>
 
+    <footer class = "site-footer">
+        <nav class = "footer-nav">
+            <a href = "index.html">Home</a>
+            <a href = "products.html">Menu</a>
+            <a href = "about.html">About</a>
+            <a href = "contact.html">Contact</a>
+        </nav>
+
+        <div class = "footer-bottom">
+            <p class = "footer-copy">&copy; 2026 Kucho Cafe</p>
+            <div class = "footer-socials">
+                <a href = "https://www.instagram.com/kuchocafe" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+                <a href="https://www.facebook.com/KuchoCafe" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+            </div>
+        </div>
+    </footer>
+
     <script src="main.js"></script>
 </body>
+</html>
