@@ -57,6 +57,49 @@ body {
     text-decoration: none;
 }
 
+.section{
+    box-sizing: border-box;
+    padding: 2rem 12rem;
+}
+
+.menu-featured{
+    display:flex;
+    flex-direction: column;
+    gap: 40px;
+}
+
+.menu-title{
+    font-family: var(--font-display);
+    font-size: 36px;
+    color: var(--primary);
+}
+
+
+.featured-item {
+    box-sizing: border-box;
+
+    width: 50%;
+    height: 250px;
+
+    display: flex;
+    align-items: flex-end;
+
+    padding: 20px;
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    overflow: hidden;
+
+    font-family: var(--font-heading);
+    font-size: 24px;
+    color: var(--primary);
+}
+
+
 @media (max-width: 1200px) {
     #navbar {
         padding: 8px 60px;
