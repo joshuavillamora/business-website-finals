@@ -30,7 +30,7 @@ body {
 }
 
 #navbar {
-    background-color: rgba(28, 48, 73, 0.9);
+    background-color: rgba(28, 48, 73, 0);
     position: relative;
     width: 100%;
     box-sizing: border-box;
@@ -62,6 +62,7 @@ body {
     width: 100%;
     height: 500px;
     overflow: hidden;
+    background: var(--background);
 }
 
 .hero-background {
@@ -75,7 +76,7 @@ body {
     object-fit: cover;
     object-position: center;
     display: block;
-    opacity: 0.6;
+    opacity: 0.8s;
 }
 
 .hero-section::after {
@@ -84,8 +85,10 @@ body {
     inset: 0;
     background: linear-gradient(
         to bottom,
-        transparent 40%,
-        rgba(28, 48, 73, 0.95) 100%
+        transparent 20%,
+        rgba(28, 48, 73, 0.3) 55%,
+        rgba(28, 48, 73, 0.8) 80%,
+        var(--background) 100%
     );
     pointer-events: none;
 }
