@@ -1,14 +1,17 @@
 <!DOCTYPE html>
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Centrale by Kucho</title>
     <link rel="stylesheet" href="styles/styles.css">
+    <link rel="stylesheet" href="styles/contact.css">
     <link rel="icon" href="/assets/cafe-logo.jpg">
 </head>
+
 <body>
     <div id="navbar">
-        <h2>Kucho Cafe</h2>
+        <img src="assets/wordmark.jpg" alt="Centrale by Kucho" height="40">
         <ul id="navlinks">
             <li><a href="index.html">Home</a></li>
             <li><a href="products.html">Menu</a></li>
@@ -16,5 +19,143 @@
             <li><a href="contact.html">Contact</a></li>
         </ul>
     </div>
-    <p>This is contacts page.</p>
+
+    <div class="split-container">
+        <div class="left-half">
+            <h1>Contact Information</h1>
+            <div class="contact-items">
+                <div class="contact-card">
+                    <h3 class="contact-label">Address:</h3>
+                    <p class="contact-value">
+                        <a href="https://maps.google.com/?q=Iloilo+Central+Market,+Guanco+St,+Iloilo+City+Proper,+Iloilo+City,+5000+Iloilo" target="_blank" rel="noopener noreferrer">Iloilo Central Market, Guanco St, Iloilo City Proper, Iloilo City, 5000 Iloilo, Philippines</a>
+                    </p>
+                </div>
+
+                <div class="contact-card">
+                    <h3 class="contact-label">Mobile Number:</h3>
+                    <p class="contact-value"><a href="tel:09176240101">0917 624 0101</a></p>
+                </div>
+
+                <div class="contact-card">
+                    <h3 class="contact-label">Email Address:</h3>
+                    <p class="contact-value"><a href="mailto:kuchocafeiloilo@gmail.com">kuchocafeiloilo@gmail.com</a></p>
+                </div>
+
+                <div class="contact-card">
+                    <h3 class="contact-label">Social Links:</h3>
+                    <div class="contact-value social-links">
+                        <a href="https://www.facebook.com/profile.php?id=61574522916754" target="_blank" rel="noopener noreferrer" class="social-link-item">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="social-icon">
+                                <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+                            </svg>
+                            <span class="social-platform">Facebook:</span>
+                            <span class="social-handle">Centrale by Kucho</span>
+                        </a>
+                        <a href="https://instagram.com/centralebykucho" target="_blank" rel="noopener noreferrer" class="social-link-item">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="social-icon">
+                                <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+                                <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                                <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+                            </svg>
+                            <span class="social-platform">Instagram:</span>
+                            <span class="social-handle">@centralebykucho</span>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="contact-card hours-card">
+                    <h3 class="contact-label">Operating Hours</h3>
+                    <div class="hours-table-wrapper">
+                        <table class="hours-table">
+                            <thead>
+                                <tr>
+                                    <th>Day</th>
+                                    <th>Hours</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr data-day="1">
+                                    <td class="day-name">Monday</td>
+                                    <td class="day-hours">10:00 AM - 9:00 PM</td>
+                                </tr>
+                                <tr data-day="2">
+                                    <td class="day-name">Tuesday</td>
+                                    <td class="day-hours">10:00 AM - 9:00 PM</td>
+                                </tr>
+                                <tr data-day="3" class="today-highlight">
+                                    <td class="day-name">Wednesday</td>
+                                    <td class="day-hours">10:00 AM - 9:00 PM</td>
+                                </tr>
+                                <tr data-day="4">
+                                    <td class="day-name">Thursday</td>
+                                    <td class="day-hours">10:00 AM - 9:00 PM</td>
+                                </tr>
+                                <tr data-day="5">
+                                    <td class="day-name">Friday</td>
+                                    <td class="day-hours">10:00 AM - 9:00 PM</td>
+                                </tr>
+                                <tr data-day="6">
+                                    <td class="day-name">Saturday</td>
+                                    <td class="day-hours">9:00 AM - 9:00 PM</td>
+                                </tr>
+                                <tr data-day="0">
+                                    <td class="day-name">Sunday</td>
+                                    <td class="day-hours">9:00 AM - 9:00 PM</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="right-half">
+            <h1>Contact/Reservation Form</h1>
+            <form action="#" method="POST" class="contact-form" id="contact-form">
+                <div id="form-alert" class="form-alert" style="display: none;"></div>
+
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" name="phone" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="topic">Inquiry Type</label>
+                    <select id="topic" name="topic">
+                        <option value="reservation">Table Reservation</option>
+                        <option value="mobile-cafe">Mobile Coffee Cart / Event Catering</option>
+                        <option value="venue-rental">Private Venue Rental / Photoshoot</option>
+                        <option value="bulk-order">Bulk Order / Pre-order</option>
+                        <option value="general">General Inquiry & Feedback</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="date">Preferred Date</label>
+                    <input type="date" id="date" name="date">
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Message / Special Requests</label>
+                    <textarea id="message" name="message" rows="4"></textarea>
+                </div>
+
+                <button type="submit" class="button">Send Message</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
 </body>
+
+</html>
