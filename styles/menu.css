@@ -112,7 +112,7 @@ body {
     color: var(--on-primary);
     background-color: var(--primary);
     border-radius: 5px;
-    border: var(--border) solid 0.5px;
+    border: var(--border) solid 1px;
     cursor: pointer;
 }
 
