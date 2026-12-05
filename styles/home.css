@@ -93,6 +93,8 @@
 
 #about-section div {
     max-width: 540px;
+    margin-top: 0px;
+    padding-top: 0px;
 }
 
 #about-section div h2 {
