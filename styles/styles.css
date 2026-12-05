@@ -114,6 +114,10 @@ button, input, select, textarea {
     z-index: 100;
 }
 
+#navbar img {
+    height: 50px;
+}
+
 #navbar h2 {
     color: var(--primary);
 }
