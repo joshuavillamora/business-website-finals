@@ -1,3 +1,35 @@
+@font-face {
+    font-family: "Park Lane NF";
+    src: url("../fonts/park-lane-nf.ttf") format("truetype");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Playfair Display Bold";
+    src: url("../fonts/playfair-display-bold.ttf") format("truetype");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Mont ExtraLight";
+    src: url("../fonts/mont-light.otf") format("opentype");
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Mont Book";
+    src: url("../fonts/mont-book.otf") format("opentype");
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
 :root {
     /* Primary colors */
     --primary: #EBC678;
@@ -18,9 +50,10 @@
     --charcoal: #4A4A48;
 
     /* Typography */
-    --font-display: "Cormorant Garamond", serif;
-    --font-heading: "Montserrat", sans-serif;
-    --font-body: "Montserrat", sans-serif;
+    --font-display: "Park Lane NF", Georgia, serif;   /* large headings (h1, h2) */
+    --font-heading: "Playfair Display Bold", sans-serif;          /* small headings and labels (h3) */
+    --font-body: "Mont Book", sans-serif;
+    --font-accent: "Mont ExtraLight", sans-serif;   /* large, light text only */
 }
 
 body {
@@ -28,6 +61,23 @@ body {
     padding: 0px;
     background-color: var(--background);
     color: var(--primary);
+    font-family: var(--font-body);
+}
+
+/* Park Lane NF has one weight (regular, all caps), so turn off the browser's faux bold */
+h1, h2 {
+    font-family: var(--font-display);
+    font-weight: 400;
+    letter-spacing: 0.04em;
+}
+
+h3 {
+    font-family: var(--font-heading);
+}
+
+/* Buttons and form fields don't inherit the page font by default */
+button, input, select, textarea {
+    font-family: inherit;
 }
 
 .button {
