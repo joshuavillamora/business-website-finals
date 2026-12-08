@@ -263,6 +263,37 @@ body {
     border-radius: 8px;
 }
 
+
+.starters-items {
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.starters-items ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 1.25rem 4rem;
+}
+
+.starters-items li {
+    padding-bottom: 1.25rem;
+}
+
+.item-with-description {
+    justify-content: flex-start;
+}
+
+.item-description {
+    margin: 0.35rem 0 0;
+    color: var(--text-secondary);
+    font-family: var(--font-body);
+    font-size: 0.875rem;
+    line-height: 1.5;
+}
+
 @media (max-width: 1200px) {
     #navbar {
         padding: 8px 60px;
@@ -277,6 +308,10 @@ body {
 
 @media (max-width: 600px) {
     .featured-items {
+        grid-template-columns: 1fr;
+    }
+
+    .starters-items ul {
         grid-template-columns: 1fr;
     }
 }
