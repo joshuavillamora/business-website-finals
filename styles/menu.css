@@ -145,6 +145,19 @@ body {
     color: var(--background);
 }
 
+.drinks-section h3 {
+    display: flex;
+    justify-content: center;
+}
+
+.drinks-description {
+    display: flex;
+    justify-content: center;
+    font-family: var(--font-body);
+    font-size: 12px;
+}
+
+
 
 @media (max-width: 1200px) {
     #navbar {
