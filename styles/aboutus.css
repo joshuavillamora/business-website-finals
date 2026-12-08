@@ -123,7 +123,7 @@
 .mvv-box h3 {
     color: var(--primary);
     font-family: var(--font-heading);
-    font-size: 22px;
+    font-size: 30px;
 }
 
 .mvv-box p {
@@ -132,22 +132,60 @@
     line-height: 1.8;
 }
 
-
 /* VALUES BOX */
 
 .values-box {
     grid-column: span 2;
 }
 
-#visit-us {
-    padding: 80px 8%;
-    text-align: center;
+.values-box h3 {
+    font-size: 30px;
+    margin-bottom: 30px;
 }
 
-#visit-us h2 {
+.values-container {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+}
+
+.value-item {
+    display: grid;
+    grid-template-columns: 200px 1fr;
+    align-items: center;
+    gap: 25px;
+
+    padding: 20px 10px;
+    text-align: left;
+
+    border-bottom: 1px solid var(--border);
+}
+
+.value-item:last-child {
+    border-bottom: none;
+}
+
+.value-item h4 {
     color: var(--primary);
-    font-family: var(--font-display);
-    font-size: 38px;
+    font-family: var(--font-heading);
+    font-size: 20px;
+    margin: 0;
+}
+
+.value-item p {
+    color: var(--text-secondary);
+    font-size: 14px;
+    line-height: 1.7;
+    margin: 0;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media screen and (max-width: 768px) {
+    .value-item {
+        grid-template-columns: 1fr;
+        gap: 8px;
+    }
 }
 
 
