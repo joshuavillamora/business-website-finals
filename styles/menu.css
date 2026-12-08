@@ -145,6 +145,19 @@ body {
     color: var(--background);
 }
 
+.featured-section {
+    background-image:
+        linear-gradient(
+            color-mix(in srgb, var(--background) 60%, transparent),
+            color-mix(in srgb, var(--background) 60%, transparent)
+        ),
+        url(/assets/Menu/Creamy\ Spinach\ Dip.jpg);
+    background-size: cover;
+    background-position: center;
+    box-sizing: border-box;
+    padding: 3rem clamp(1rem, 13vw, 16rem);
+}
+
 .full-menu {
     padding: 2rem clamp(1rem, 6vw, 6rem);
 }
