@@ -12,7 +12,7 @@
         <h2>Kucho Cafe</h2>
         <ul id="navlinks">
             <li><a href="index.html">Home</a></li>
-            <li><a href="menu.html">Menu</a></li>
+            <li><a href="products.html">Menu</a></li>
             <li><a href="about.html">About</a></li>
             <li><a href="contact.html">Contact</a></li>
         </ul>
@@ -23,23 +23,17 @@
     </div>
 
     <div class = "featured-section">
-        <div class="menu-featured">
+        
+        <div class="menu-title">Featured Items</div>
 
-            <div class="menu-title">
-                Featured Items
-            </div>
 
-            <div class = "featued-buttons">
-                <button type = "button" class = "featured-button" id = "featured-prev" aria-label="Previous items">
-                    <i class="bi bi-chevron-left" aria-hidden="true"></i>
-                </button>
-                <button type = "button" class = "featured-button" id = "featured-next" aria-label="Next items">
-                    <i class="bi bi-chevron-right" aria-hidden="true"></i>
-                </button>
-            </div>
-        </div>
+        <div class = "featured-carousel">
 
-        <div class = "featured-items" id = "featured-track">
+            <button type="button" class="featured-btn featured-prev" id="featured-prev" aria-label="Previous items">
+                <i class="bi bi-chevron-left" aria-hidden="true"></i>
+            </button>
+
+            <div class = "featured-items" id = "featured-track">
                 <div class="featured-item" style="background-image: url('assets/menu/Almond\ Roca\ Sans\ Rival.jpg');">
                     Almond Roca Sans Rival
                 </div>
@@ -59,7 +53,14 @@
                     Creamy Spinach Dip
                 </div>
             </div>
+
+            <button type="button" class="featured-btn featured-next" id="featured-next" aria-label="Next items"></button>
+                <i class="bi bi-chevron-right" aria-hidden="true"></i>
+            </button>
         </div>
+    </div>
+
+        
     </div>
     
     <footer class = "site-footer">
