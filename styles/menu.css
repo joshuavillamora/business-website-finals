@@ -79,6 +79,7 @@ body {
     color: var(--primary);
     display: flex;
     justify-content: center;
+    margin-top: 4rem;
 }
 
 .featured-items {
