@@ -152,7 +152,7 @@ body {
             color-mix(in srgb, var(--background) 60%, transparent),
             color-mix(in srgb, var(--background) 60%, transparent)
         ),
-        url(/assets/Menu/Creamy\ Spinach\ Dip.jpg);
+        url(/assets/counter.jpg);
     background-size: cover;
     background-position: center;
     box-sizing: border-box;
