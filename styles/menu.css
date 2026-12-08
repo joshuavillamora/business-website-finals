@@ -58,7 +58,6 @@ body {
 }
 
 .hero-section {
-    position: relative;
     width: 100%;
     height: 500px;
     overflow: hidden;
@@ -81,50 +80,69 @@ body {
 
 .section{
     box-sizing: border-box;
-    padding: 2rem 12rem;
 }
 
 .menu-featured{
-    display:flex;
-    flex-direction: column;
-    gap: 40px;
-}
 
-.menu-title{
-    font-family: var(--font-display);
-    font-size: 36px;
-    color: var(--primary);
-}
-
-.featured-item {
-    box-sizing: border-box;
-
-    width: 50%;
-    height: 250px;
-
+    left: -0%;
     display: flex;
-    align-items: flex-end;
-
-    padding: 20px;
-
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-
-    border: 1px solid var(--border);
-    border-radius: 12px;
-    overflow: hidden;
-
-    font-family: var(--font-heading);
-    font-size: 24px;
-    color: var(--primary);
+    flex-wrap: wrap;
+    flex-direction: row;
+    justify-content: center;
+    align-content: flex-start;
+    /* just set the background color, 4th number to zero if you want it gone */
+    background-color:  rgba(0, 0, 0, 0.1);
+    width: 100%;
+    height: 100%;
 }
-
-
-@media (max-width: 1200px) {
-    #navbar {
-        padding: 8px 60px;
-    }
+.menu-all{
+    left: -0%;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    justify-content: center;
+    align-content: flex-start;
+    background-color:  rgba(0, 0, 0, 0.3);
+    width: 100%;
+    height: 100%;
+}
+.menu-title{
+    font-display: "Cormorant Garamond", serif;
+    font-size: 4rem;
+    display: flex;
+    justify-content: center;
+    color: goldenrod;
+    width: 100rem;
+    height: 5rem;
+    flex-basis: 100%;
+    margin-top: 1rem;
+}
+.featured-item{
+    display: flex;
+    width: 46%;
+    height: 10em;
+    border-radius: 1rem;
+    background-color:  rgba(50, 50, 100, 0.5);
+    margin: 1rem;
+    padding: 1rem;
+    font-family: var(--font-heading);
+    font-size: 1.7rem;
+    color: var(--primary);
+    background-size: cover;
+    background-position-x: center;
+    background-position-y: center;
+    justify-content: flex-start;
+    align-items: flex-end;
+    text-shadow: -1px -1px 0 #000, 1px -1px 0 #000, -1px 1px 0 #000, 1px 1px 0 #000;
+}
+.menu-item{
+    display: flex;
+    width: 46%;
+    height: 5em;
+    border-radius: 1rem;
+    margin: .5rem;
+    padding: 1rem;
+    background-color:  rgba(50, 50, 100, 0.5);
 }
 
 @media (max-width: 900px) {
