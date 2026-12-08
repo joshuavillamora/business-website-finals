@@ -145,6 +145,17 @@ body {
     color: var(--background);
 }
 
+.full-menu {
+    padding: 2rem clamp(1rem, 6vw, 6rem);
+}
+
+.left-column,
+.right-column {
+    display: flex;
+    flex-direction: column;
+    gap: 2.5rem;
+}
+
 .drinks-section h3 {
     display: flex;
     justify-content: center;
@@ -155,15 +166,65 @@ body {
     justify-content: center;
     font-family: var(--font-body);
     font-size: 12px;
+    margin-bottom: 3rem;
 }
 
 .drinks-grid {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
-    max-width: 1200px;
+    max-width: 1100px;
     margin: 0 auto;
-    gap: 1.5rem;
-    padding: 2rem 12rem;
+    gap: 4rem;
+}
+
+.drinks-category h4 {
+    display: flex;
+    justify-content: center;
+}
+
+.drinks-category li {
+    margin-bottom: 1.25rem;
+}
+
+.item-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 1rem;
+}
+
+.item-name {
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+}
+
+.item-price {
+    font-weight: 700;
+    color: var(--primary);
+    white-space: nowrap;
+}
+
+.drinks-category{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.drinks-category h4 {
+    margin: 0;
+}
+
+.drinks-category ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.section-divider {
+    border: 0;
+    height: 2px;
+    background-color: var(--border);
+    margin: 4px 0;
 }
 
 @media (max-width: 1200px) {
