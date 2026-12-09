@@ -263,13 +263,12 @@ body {
     border-radius: 8px;
 }
 
-
-.starters-items {
+.starter-menu- {
     max-width: 1100px;
     margin: 0 auto;
 }
 
-.starters-items ul {
+.starter-menu- ul {
     list-style: none;
     padding: 0;
     margin: 0;
@@ -278,12 +277,20 @@ body {
     gap: 1.25rem 4rem;
 }
 
-.starters-items li {
+.starter-menu- li {
     padding-bottom: 1.25rem;
 }
 
-.item-with-description {
+.starter-items {
+    display: flex;
     justify-content: flex-start;
+    align-items: baseline;
+    gap: 1rem;
+}
+
+.starter-description {
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
 }
 
 .item-description {
@@ -311,7 +318,7 @@ body {
         grid-template-columns: 1fr;
     }
 
-    .starters-items ul {
+    .starter-menu- ul {
         grid-template-columns: 1fr;
     }
 }
