@@ -25,6 +25,7 @@
 .featured-items {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-auto-rows: 1fr;
     gap: 1.5rem;
 }
 
@@ -49,12 +50,14 @@
     flex-direction: column;
     gap: 12px;
     padding: 20px;
+    flex: 1;
 }
 
 .featured-description {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    margin-top: auto;
 }
 
 .featured-content h3 {
@@ -79,6 +82,7 @@
     font-size: 16px;
     cursor: pointer;
     transition: 0.2s;
+    width: 100%;
 }
 
 .order-btn:hover {
