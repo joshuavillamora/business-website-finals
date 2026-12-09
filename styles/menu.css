@@ -304,6 +304,15 @@
     border-radius: 8px;
 }
 
+.rice-platters-description {
+    display: flex;
+    justify-content: center;
+    font-family: var(--font-body);
+    font-size: 12px;
+    font-weight: 600;
+    margin-top: 0%;
+}
+
 @media (max-width: 900px) {
     .featured-items {
         grid-template-columns: repeat(2, minmax(0, 1fr));
