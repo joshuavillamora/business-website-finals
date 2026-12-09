@@ -203,12 +203,12 @@
     border-radius: 8px;
 }
 
-.starter-menu- {
+.starter-menu {
     max-width: 1100px;
     margin: 0 auto;
 }
 
-.starter-menu- ul {
+.starter-menu ul {
     list-style: none;
     padding: 0;
     margin: 0;
@@ -217,7 +217,7 @@
     gap: 1.25rem 4rem;
 }
 
-.starter-menu- li {
+.starter-menu li {
     padding-bottom: 1.25rem;
 }
 
@@ -234,7 +234,7 @@
 }
 
 .item-description {
-    margin: 0.35rem 0 0;
+    margin: 0.35rem 0 1.25rem;
     color: var(--text-secondary);
     font-family: var(--font-body);
     font-size: 0.875rem;
