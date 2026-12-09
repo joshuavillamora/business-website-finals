@@ -213,10 +213,6 @@ button, input, select, textarea {
     text-decoration: none;
 }
 
-#sidebar.active {
-    display: flex;
-}
-
 .site-footer {
     background-color: var(--surface);
     border-top: 1px solid var(--border);
@@ -354,5 +350,9 @@ button, input, select, textarea {
 
     #hamburger {
         display: block;
+    }
+
+    #sidebar.active {
+        display: flex;
     }
 }
