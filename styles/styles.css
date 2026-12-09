@@ -208,7 +208,7 @@ button, input, select, textarea {
 
 #sidebar a {
     display: block;
-    padding: 16px 0px;
+    padding: 24px 0px;
     color: var(--primary);
     text-decoration: none;
 }
