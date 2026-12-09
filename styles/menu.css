@@ -1,68 +1,8 @@
-:root {
-    /* Primary colors */
-    --primary: #E6C377;
-    --on-primary: #1C3049; 
-    --secondary: #f0d595; 
-
-    /* Background colors */
-    --background: #1C3049;  
-    --surface: #243B5A;  
-
-    /* Text colors */
-    --text-primary: #F8E8B8;
-    --text-secondary: #A9B4C4;
-
-    /* Other colors */
-    --border: #34506F;
-    --accent: #E6C377;
-
-    /* Typography */
-    --font-display: "Cormorant Garamond", serif;
-    --font-heading: "Montserrat", sans-serif;
-    --font-body: "Montserrat", sans-serif;
-}
-
-body {
-    margin: 0px;
-    padding: 0px;
-    background-color: var(--background);
-    color: var(--primary);
-}
-
-#navbar {
-    background-color: rgba(28, 48, 73, 0);
-    position: relative;
-    width: 100%;
-    box-sizing: border-box;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 8px 200px;
-    z-index: 100;
-}
-
-#navbar h2 {
-    color: var(--primary);
-}
-
-#navlinks {
-    display: flex;
-    list-style: none;
-    gap: 50px;
-    font-size: 20px;
-}
-
-#navlinks a {
-    color: var(--primary);
-    text-decoration: none;
-}
-
 .featured-section {
     display: flex;
     flex-direction: column;
     gap: 40px;
     box-sizing: border-box;
-    padding: 2rem 12rem;
 }
 
 .featured-carousel {

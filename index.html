@@ -11,14 +11,28 @@
 </head>
 
 <body>
+    <div id="sidebar">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </div>
+
     <div id="navbar">
         <img src="assets/centrale-wordmark.png" alt="Centrale by Kucho">
         <ul id="navlinks">
             <li><a href="index.html">Home</a></li>
-            <li><a href="products.html">Menu</a></li>
+            <li><a href="menu.html">Menu</a></li>
             <li><a href="about.html">About</a></li>
             <li><a href="contact.html">Contact</a></li>
         </ul>
+        <div id="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
     </div>
     
     <div id="hero-section">
@@ -27,8 +41,8 @@
             <h1>Centrale by Kucho</h1>
             <p>The art of coffee and conversation.</p>
             <div id="hero-buttons">
-                <button>View Menu</button>
-                <button>Contact Us</button>
+                <a href="products.html"><button>View Menu</button></a>
+                <a href="contact.html"><button>Contact Us</button></a>
             </div>
         </div>
     </div>
@@ -38,7 +52,7 @@
             <h2>The Centrale Idea</h2>
             <p>Locally-sourced materials curated by Ilonggo artisans in each corner of Centrale houses cherished elements of Ilonggo identity. Fragments of “kucho-kucho,” the mellow art of conversation, are embodied in various areas in the store, designed with the intention of infusing meaningful moments into your favorite cup. So take a seat with us, have a sip, and stay for as long as you need. Centrale by Kucho is ready to serve you.</p>
             <br>
-            <button class="button">EXPLORE</button>
+            <a href="about.html"><button class="button">EXPLORE</button></a>
         </div>
         <img src="/assets/about.jpg" alt="Cool interior image" height="400px">
     </div>
@@ -65,7 +79,7 @@
                 <p>Monday - Friday: 10am - 9pm</p>
                 <p>Saturday - Sunday: 9am - 9pm</p>
                 <br>    
-                <button class="button">CONTACT US</button>
+                <a href="contact.html"><button class="button">CONTACT US</button></a>
             </div>
             <img src="/assets/counter.jpg" alt="Counter" id="contacts-image" height="400px">
         </div>
