@@ -217,6 +217,18 @@
     gap: 1.25rem 4rem;
 }
 
+.chicken-pancakes-layout {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 4rem;
+    align-items: center;
+}
+
+.chicken-pancakes-layout ul {
+    grid-template-columns: 1fr;
+    gap: 0;
+}
+
 .starter-menu li {
     padding-bottom: 1.25rem;
 }
@@ -263,5 +275,10 @@
 
     .starter-menu- ul {
         grid-template-columns: 1fr;
+    }
+
+    .chicken-pancakes-layout {
+        grid-template-columns: 1fr;
+        gap: 1.25rem;
     }
 }
