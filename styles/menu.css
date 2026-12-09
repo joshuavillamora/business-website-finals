@@ -250,6 +250,18 @@
     margin: auto auto 3rem;
 }
 
+.sliced-cakes-layout {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 4rem;
+    align-items: start;
+}
+
+.sliced-cakes-layout ul {
+    grid-template-columns: 1fr;
+    gap: 0;
+}
+
 .chicken-pancakes-layout {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -334,6 +346,11 @@
     }
 
     .rice-platters-layout {
+        grid-template-columns: 1fr;
+        gap: 1.25rem;
+    }
+
+    .sliced-cakes-layout {
         grid-template-columns: 1fr;
         gap: 1.25rem;
     }
