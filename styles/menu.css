@@ -250,12 +250,6 @@
     border-radius: 8px;
 }
 
-@media (max-width: 1200px) {
-    #navbar {
-        padding: 8px 60px;
-    }
-}
-
 @media (max-width: 900px) {
     .featured-items {
         grid-template-columns: repeat(2, minmax(0, 1fr));
