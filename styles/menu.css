@@ -267,6 +267,11 @@
     gap: 0;
 }
 
+.sliced-cakes-right {
+    padding-left: 1rem;
+    box-sizing: border-box;
+}
+
 .chicken-pancakes-layout {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
