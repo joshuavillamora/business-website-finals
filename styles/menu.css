@@ -1,0 +1,179 @@
+:root {
+    /* Primary colors */
+    --primary: #E6C377;
+    --on-primary: #1C3049; 
+    --secondary: #f0d595; 
+
+    /* Background colors */
+    --background: #1C3049;  
+    --surface: #243B5A;  
+
+    /* Text colors */
+    --text-primary: #F8E8B8;
+    --text-secondary: #A9B4C4;
+
+    /* Other colors */
+    --border: #34506F;
+    --accent: #E6C377;
+
+    /* Typography */
+    --font-display: "Cormorant Garamond", serif;
+    --font-heading: "Montserrat", sans-serif;
+    --font-body: "Montserrat", sans-serif;
+}
+
+body {
+    margin: 0px;
+    padding: 0px;
+    background-color: var(--background);
+    color: var(--primary);
+}
+
+#navbar {
+    background-color: rgba(28, 48, 73, 0);
+    position: relative;
+    width: 100%;
+    box-sizing: border-box;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 200px;
+    z-index: 100;
+}
+
+#navbar h2 {
+    color: var(--primary);
+}
+
+#navlinks {
+    display: flex;
+    list-style: none;
+    gap: 50px;
+    font-size: 20px;
+}
+
+#navlinks a {
+    color: var(--primary);
+    text-decoration: none;
+}
+
+.hero-section {
+    width: 100%;
+    height: 500px;
+    overflow: hidden;
+    background: var(--background);
+}
+
+.hero-background {
+    width: 100%;
+    height: 100%;
+}
+
+.hero-image {
+    width: 100%;
+    height: 75%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+    opacity: 0.8s;
+}
+
+.section{
+    box-sizing: border-box;
+}
+
+.menu-featured{
+
+    left: -0%;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    justify-content: center;
+    align-content: flex-start;
+    /* just set the background color, 4th number to zero if you want it gone */
+    background-color:  rgba(0, 0, 0, 0.1);
+    width: 100%;
+    height: 100%;
+}
+.menu-all{
+    left: -0%;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    justify-content: center;
+    align-content: flex-start;
+    background-color:  rgba(0, 0, 0, 0.3);
+    width: 100%;
+    height: 100%;
+}
+.menu-title{
+    font-display: "Cormorant Garamond", serif;
+    font-size: 4rem;
+    display: flex;
+    justify-content: center;
+    color: goldenrod;
+    width: 100rem;
+    height: 5rem;
+    flex-basis: 100%;
+    margin-top: 1rem;
+}
+.featured-item{
+    display: flex;
+    width: 46%;
+    height: 10em;
+    border-radius: 1rem;
+    background-color:  rgba(50, 50, 100, 0.5);
+    margin: 1rem;
+    padding: 1rem;
+    font-family: var(--font-heading);
+    font-size: 1.7rem;
+    color: var(--primary);
+    background-size: cover;
+    background-position-x: center;
+    background-position-y: center;
+    justify-content: flex-start;
+    align-items: flex-end;
+    text-shadow: -1px -1px 0 #000, 1px -1px 0 #000, -1px 1px 0 #000, 1px 1px 0 #000;
+}
+.menu-item{
+    display: flex;
+    width: 46%;
+    height: 5em;
+    border-radius: 1rem;
+    margin: .5rem;
+    padding: 1rem;
+    background-color:  rgba(50, 50, 100, 0.5);
+}
+
+@media (max-width: 900px) {
+    #navbar {
+        padding: 8px 30px;
+    }
+
+    .split-container {
+        flex-direction: column;
+        margin-top: 40px;
+        padding: 0 24px;
+        gap: 40px;
+    }
+
+    .left-half,
+    .right-half {
+        max-width: 100%;
+        width: 100%;
+    }
+}
+
+@media (max-width: 600px) {
+    .contact-card,
+    .contact-item,
+    .info-item {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .contact-value,
+    .info-value {
+        text-align: left;
+    }
+}
