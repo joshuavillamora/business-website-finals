@@ -183,6 +183,21 @@
     margin: 0;
 }
 
+.blend-beverages-content {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(120px, 0.75fr);
+    align-items: start;
+    gap: 1rem;
+}
+
+.blend-beverages-photo {
+    width: 100%;
+    height: 275px;
+    object-fit: cover;
+    border-radius: 8px;
+    transform: translateY(10px);
+}
+
 .section-divider {
     border: 0;
     height: 2px;
@@ -363,5 +378,13 @@
     .sliced-cakes-layout {
         grid-template-columns: 1fr;
         gap: 1.25rem;
+    }
+
+    .blend-beverages-content {
+        grid-template-columns: 1fr;
+    }
+
+    .blend-beverages-photo {
+        height: 220px;
     }
 }
