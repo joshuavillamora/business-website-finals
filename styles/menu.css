@@ -237,7 +237,7 @@
     gap: 1.25rem 4rem;
 }
 
-.rice-platters-layout {
+.chicken-rice-layout {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 4rem;
@@ -246,24 +246,40 @@
     align-items: stretch;
 }
 
+.chicken-pancakes-column {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    margin-bottom: 0;
+}
+
+.rice-heritage-column {
+    min-width: 0;
+}
+
+.chicken-pancakes-column .category-divider {
+    margin-top: auto;
+}
+
+.rice-heritage-column {
+    gap: 0;
+}
+
+.rice-heritage-column .menu-sections {
+    margin-bottom: 0;
+}
+
+.rice-heritage-column ul {
+    grid-template-columns: 1fr;
+    gap: 0;
+}
+
 .rice-platters-category {
     display: flex;
     flex-direction: column;
 }
 
-.rice-platters-layout .starter-menu {
-    width: 100%;
-    max-width: none;
-    margin: 0;
-    padding-left: 1rem;
-    box-sizing: border-box;
-}
-
-.rice-platters-layout ul {
-    grid-template-columns: 1fr;
-    gap: 0;
-}
-
+.chicken-pancakes-column .category-divider,
 .rice-platters-category .category-divider {
     width: calc(100% - 2rem);
     max-width: none;
@@ -298,10 +314,10 @@
 }
 
 .chicken-pancakes-layout {
-    display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 4rem;
-    align-items: center;
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+    align-items: stretch;
 }
 
 .chicken-pancakes-layout ul {
@@ -375,12 +391,7 @@
         grid-template-columns: 1fr;
     }
 
-    .chicken-pancakes-layout {
-        grid-template-columns: 1fr;
-        gap: 1.25rem;
-    }
-
-    .rice-platters-layout {
+    .chicken-rice-layout {
         grid-template-columns: 1fr;
         gap: 1.25rem;
     }
