@@ -427,6 +427,21 @@
         padding: 10px 12px;
         font-size: 14px;
     }
+
+    .drinks-grid {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+
+    .left-column,
+    .right-column {
+        gap: 2rem;
+    }
+
+    .drinks-photo {
+        height: 200px;
+    }
+
     .starter-menu ul {
         grid-template-columns: 1fr;
     }
