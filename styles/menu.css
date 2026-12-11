@@ -451,6 +451,18 @@
         gap: 1.25rem;
     }
 
+    .chicken-pancakes-column,
+    .rice-platters-category {
+        display: block;
+    }
+
+    .chicken-pancakes-column .category-divider,
+    .rice-platters-category .category-divider {
+        width: 100%;
+        max-width: 1100px;
+        margin: 1rem auto 3rem;
+    }
+
     .sliced-cakes-layout {
         grid-template-columns: 1fr;
         gap: 1.5rem;
