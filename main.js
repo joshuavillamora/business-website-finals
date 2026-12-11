@@ -1,3 +1,11 @@
+const hamburger = document.getElementById('hamburger');
+const sidebar = document.getElementById('sidebar')
+
+hamburger.addEventListener('click', () => {
+    hamburger.classList.toggle('active');
+    sidebar.classList.toggle('active');
+})
+
 const heroImage = document.getElementById('hero-image');
 const contactsSection = document.getElementById('contacts-section');
 
