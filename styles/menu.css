@@ -397,14 +397,17 @@
     .featured-items {
         grid-template-columns: repeat(2, minmax(0, 1fr));
     }
+
+    
 }
 
 @media (max-width: 600px) {
+
     .featured-items {
         grid-template-columns: 1fr;
     }
 
-    .starter-menu- ul {
+    .starter-menu ul {
         grid-template-columns: 1fr;
     }
 
@@ -413,6 +416,23 @@
         gap: 1.25rem;
     }
 
+    .sliced-cakes-layout {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+
+    .sliced-cakes-photo {
+        width: 100%;
+        max-width: 250px;
+        height: 170px;
+        object-fit: cover;
+        justify-self: center;
+        transform: none;
+    }
+
+    .sliced-cakes-right {
+        margin-left: 0;
+    }
     .blend-beverages-content {
         grid-template-columns: 1fr;
     }
@@ -420,4 +440,5 @@
     .blend-beverages-photo {
         height: 220px;
     }
+
 }
