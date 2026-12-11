@@ -396,9 +396,7 @@
 @media (max-width: 900px) {
     .featured-items {
         grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-
-    
+    }    
 }
 
 @media (max-width: 600px) {
@@ -419,6 +417,15 @@
     .sliced-cakes-layout {
         grid-template-columns: 1fr;
         gap: 1.5rem;
+    }
+
+    .rice-platters-category h3 {
+        justify-content: flex-start;
+    }
+
+    .rice-platters-category ul li {
+        text-align: left;
+        justify-self: stretch;
     }
 
     .sliced-cakes-photo {
