@@ -83,6 +83,10 @@
     cursor: pointer;
     transition: 0.2s;
     width: 100%;
+    display: block;
+    box-sizing: border-box;
+    text-align: center;
+    text-decoration: none;
 }
 
 .order-btn:hover {
